@@ -1,0 +1,11 @@
+rank	antecedent_ids	consequent_ids	support_count	support	confidence	lift	antecedent_items	consequent_items
+1	10	124	171	0.017497	0.331395	3.0212	beef	root vegetables
+2	158,166	167	149	0.015246	0.358173	2.551331	tropical fruit, whole milk	yogurt
+3	162,166	167	107	0.010949	0.337539	2.404353	whipped/sour cream, whole milk	yogurt
+4	32,166	167	101	0.010335	0.336667	2.398137	citrus fruit, whole milk	yogurt
+5	42	167	170	0.017395	0.324427	2.310955	curd	yogurt
+6	11	167	104	0.010642	0.318043	2.265476	berries	yogurt
+7	41	167	122	0.012483	0.312821	2.228276	cream cheese	yogurt
+8	158,124	166	118	0.012074	0.570048	2.216905	tropical fruit, root vegetables	whole milk
+9	124,167	166	143	0.014632	0.562992	2.189464	root vegetables, yogurt	whole milk
+10	162,167	166	107	0.010949	0.52451	2.039807	whipped/sour cream, yogurt	whole milk

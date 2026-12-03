@@ -1,0 +1,5 @@
+dataset,our_count,spmf_count,match_rate_pct
+Chess,8227,8227,100.0
+Mushroom,600817,600817,100.0
+Retail,159,159,100.0
+Accidents,32528,32528,100.0

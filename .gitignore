@@ -1,0 +1,8 @@
+.agents/
+skills-lock.json
+.DS_Store
+**/.ipynb_checkpoints/
+*.ji
+*.cov
+*.mem
+*.prof

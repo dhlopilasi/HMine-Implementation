@@ -1,0 +1,5 @@
+dataset,minsup_values,n_minsups,avg_peak_rss_baseline_kb,avg_peak_rss_optimized_kb
+Chess,3037|2557|2078,3,346368.0,353776.0
+Mushroom,2525|842|253,3,1.473456e6,1.5136107e6
+Retail,882|177|23,3,374848.0,369957.3
+Accidents,272146|187100|136074,3,1.6049547e6,1.567264e6
